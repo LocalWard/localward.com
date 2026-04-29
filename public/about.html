@@ -6,7 +6,9 @@
   <title>About — LocalWard</title>
   <meta name="description" content="LocalWard's mission is to rebuild trust in browser software with single-purpose, privacy-first, open-source tools." />
   <link rel="stylesheet" href="/style.css" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡</text></svg>" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 </head>
 <body>
 
@@ -44,6 +46,7 @@
         <p>Browser extensions have broad access to your browsing activity. Most of the time that's fine — but when an extension is acquired, or updates quietly in the background, or adds "analytics" in a minor version bump, users have no way to know.</p>
         <p>The trust model for browser extensions is broken. You install something, you trust it forever, and you have no visibility into whether that trust is still warranted.</p>
         <p>LocalWard exists to fix that with a simple approach: every tool we build is open source, single-purpose, and committed to staying that way. No acquisition clause. No pivot to SaaS. No silent telemetry.</p>
+        <p>We are local-first and privacy-first — not local-only. Local storage is the default for every tool. When a feature benefits from a server, that server is open source, self-hostable, and strictly opt-in. Trust comes from transparency, not from a blanket no-network promise.</p>
         <p>We run a standardized security and privacy review for every extension before it ships, and every line of code is auditable on GitHub.</p>
       </div>
       <div>
@@ -54,7 +57,7 @@
           </div>
           <div class="stat-card">
             <div class="stat-number">0</div>
-            <div class="stat-label">External servers</div>
+            <div class="stat-label">Closed server components</div>
           </div>
           <div class="stat-card">
             <div class="stat-number">MIT</div>
@@ -62,7 +65,7 @@
           </div>
           <div class="stat-card">
             <div class="stat-number">100%</div>
-            <div class="stat-label">Local data storage</div>
+            <div class="stat-label">User-owned data</div>
           </div>
         </div>
       </div>
@@ -78,8 +81,9 @@
 
     <ul class="principles-list">
       <li><strong>Permission minimalism</strong> — We only request what a tool genuinely needs. Every permission is documented and explained.</li>
-      <li><strong>No remote calls</strong> — Our extensions don't phone home. No analytics, no crash reporters, no feature flags.</li>
-      <li><strong>Data ownership</strong> — Anything a tool stores belongs to you. Data lives on your machine, never in our database.</li>
+      <li><strong>Local-first by default</strong> — Data stays on your machine unless you explicitly opt in to a server feature. Network features are additive, never required.</li>
+      <li><strong>Open server components</strong> — Any server we build is open source and self-hostable. No closed binaries, no "trust us." If we can't open-source it, we don't ship it.</li>
+      <li><strong>Data ownership</strong> — Anything a tool stores belongs to you. Export is always available, in a portable format, without our involvement.</li>
       <li><strong>Auditable updates</strong> — Every release has a public changelog and diff. Review what changed before an update applies.</li>
     </ul>
   </section>

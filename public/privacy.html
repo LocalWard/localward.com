@@ -6,7 +6,9 @@
   <title>Privacy Policy — LocalWard</title>
   <meta name="description" content="LocalWard's privacy policy. Short version: we don't collect anything." />
   <link rel="stylesheet" href="/style.css" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡</text></svg>" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 </head>
 <body>
 
@@ -40,7 +42,7 @@
     <div class="prose">
 
       <h2>The short version</h2>
-      <p>LocalWard browser extensions and plugins do not collect, transmit, or store any user data on external servers. Everything stays on your device.</p>
+      <p>LocalWard browser extensions and plugins do not collect or transmit data without your explicit knowledge and control. Local storage is the default. Any feature that sends data elsewhere is opt-in, clearly disclosed, and initiated by you.</p>
 
       <h2>This website (localward.com)</h2>
       <p>This website is a static site hosted on Cloudflare. We do not run analytics, tracking scripts, or cookies. Cloudflare may log standard web server data (IP address, request path, timestamp) as part of its infrastructure — refer to <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare's privacy policy</a> for details on how that data is handled.</p>
@@ -49,19 +51,19 @@
       <h2>Browser extensions</h2>
       <p>All LocalWard browser extensions follow the same data principles:</p>
       <ul>
-        <li>No data is sent to LocalWard servers (we don't run any)</li>
         <li>No analytics or usage telemetry</li>
         <li>No crash reporters or error logging to external services</li>
         <li>No third-party SDKs with network access</li>
-        <li>All storage is local — browser <code>localStorage</code>, <code>IndexedDB</code>, or exported files on your machine</li>
+        <li>Storage is local by default — browser <code>localStorage</code>, <code>IndexedDB</code>, or exported files on your machine</li>
+        <li>Any feature that transmits data is opt-in, off by default, configured by you, and documented plainly</li>
       </ul>
-      <p>Each extension's README documents exactly which browser permissions it requests and why.</p>
+      <p>Each extension's README documents exactly which browser permissions it requests, why, and what data (if any) can leave your device.</p>
 
       <h2>SaveChats</h2>
       <p>SaveChats reads conversation content from AI chat pages (ChatGPT, Claude, Gemini) only when you explicitly trigger a save. That content is written to a local Markdown file on your machine. Nothing is sent anywhere else.</p>
 
       <h2>BrowseLog</h2>
-      <p>BrowseLog records URLs you visit in browser local storage. That data never leaves your device. Exports are generated locally and saved to wherever you choose on your machine.</p>
+      <p>BrowseLog records URLs you visit in browser local storage. Exports are generated locally and saved to wherever you choose on your machine. BrowseLog includes an optional webhook sync feature — disabled by default — that lets you POST your history to a URL you configure (for example, a self-hosted server or an Obsidian plugin). No data is sent anywhere unless you enable this feature and provide an endpoint.</p>
 
       <h2>LocalWard Webhooks for Obsidian</h2>
       <p>This Obsidian plugin runs a local HTTP server that listens only on <code>localhost</code>. It accepts data from other LocalWard extensions running in the same browser on the same machine. No data is transmitted over the internet.</p>
