@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — LocalWard</title>
+  <meta name="description" content="LocalWard's mission is to rebuild trust in browser software with single-purpose, privacy-first, open-source tools." />
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡</text></svg>" />
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="/">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+      </svg>
+      LocalWard
+    </a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/about" class="active">About</a></li>
+      <li><a href="/privacy">Privacy</a></li>
+      <li><a href="https://github.com/LocalWard" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <div class="hero" style="padding-bottom: 48px;">
+    <div class="hero-badge">Our Mission</div>
+    <h1>Rebuilding trust in<br>browser software</h1>
+    <p>Extensions have an ownership problem. Tools get acquired, mission statements drift, and users are left wondering what their browser is actually doing.</p>
+  </div>
+
+  <hr class="divider" />
+
+  <section>
+    <div class="about-content">
+      <div>
+        <p class="section-label">The problem</p>
+        <h2 class="section-title" style="margin-bottom: 24px;">Extensions shouldn't be a black box</h2>
+        <p>Browser extensions have broad access to your browsing activity. Most of the time that's fine — but when an extension is acquired, or updates quietly in the background, or adds "analytics" in a minor version bump, users have no way to know.</p>
+        <p>The trust model for browser extensions is broken. You install something, you trust it forever, and you have no visibility into whether that trust is still warranted.</p>
+        <p>LocalWard exists to fix that with a simple approach: every tool we build is open source, single-purpose, and committed to staying that way. No acquisition clause. No pivot to SaaS. No silent telemetry.</p>
+        <p>We run a standardized security and privacy review for every extension before it ships, and every line of code is auditable on GitHub.</p>
+      </div>
+      <div>
+        <div class="about-stat-grid">
+          <div class="stat-card">
+            <div class="stat-number">3</div>
+            <div class="stat-label">Extensions &amp; plugins</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">0</div>
+            <div class="stat-label">External servers</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">MIT</div>
+            <div class="stat-label">License on everything</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Local data storage</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <section>
+    <p class="section-label">How we build</p>
+    <h2 class="section-title">Our standards</h2>
+    <p class="section-sub">Every LocalWard tool ships with the same commitments, reviewed before release.</p>
+
+    <ul class="principles-list">
+      <li><strong>Permission minimalism</strong> — We only request what a tool genuinely needs. Every permission is documented and explained.</li>
+      <li><strong>No remote calls</strong> — Our extensions don't phone home. No analytics, no crash reporters, no feature flags.</li>
+      <li><strong>Data ownership</strong> — Anything a tool stores belongs to you. Data lives on your machine, never in our database.</li>
+      <li><strong>Auditable updates</strong> — Every release has a public changelog and diff. Review what changed before an update applies.</li>
+    </ul>
+  </section>
+
+  <hr class="divider" />
+
+  <section style="padding-bottom: 40px;">
+    <p class="section-label">Get involved</p>
+    <h2 class="section-title">Open source means open collaboration</h2>
+    <p class="section-sub">Found a bug? Have a feature idea? Want to audit the code? All of it happens in the open.</p>
+    <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+      <a href="https://github.com/LocalWard" target="_blank" rel="noopener" class="btn btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+        </svg>
+        GitHub Organization
+      </a>
+      <a href="/" class="btn btn-ghost">View Extensions</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-left">© 2025 LocalWard. MIT Licensed. &nbsp;·&nbsp; <a href="mailto:support@localward.com" style="color:var(--muted)">support@localward.com</a></div>
+    <ul class="footer-links">
+      <li><a href="/about">About</a></li>
+      <li><a href="/privacy">Privacy</a></li>
+      <li><a href="https://github.com/LocalWard" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>

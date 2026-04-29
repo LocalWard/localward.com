@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — LocalWard</title>
+  <meta name="description" content="LocalWard's privacy policy. Short version: we don't collect anything." />
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡</text></svg>" />
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="/">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+      </svg>
+      LocalWard
+    </a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/privacy" class="active">Privacy</a></li>
+      <li><a href="https://github.com/LocalWard" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <div class="hero" style="padding-bottom: 48px; text-align: left;">
+    <div class="hero-badge" style="display: inline-flex;">Privacy Policy</div>
+    <h1 style="text-align: left;">We don't collect<br>anything</h1>
+    <p style="text-align: left; margin-left: 0;">Last updated: April 2025. Questions? <a href="mailto:support@localward.com">support@localward.com</a></p>
+  </div>
+
+  <hr class="divider" />
+
+  <section>
+    <div class="prose">
+
+      <h2>The short version</h2>
+      <p>LocalWard browser extensions and plugins do not collect, transmit, or store any user data on external servers. Everything stays on your device.</p>
+
+      <h2>This website (localward.com)</h2>
+      <p>This website is a static site hosted on Cloudflare. We do not run analytics, tracking scripts, or cookies. Cloudflare may log standard web server data (IP address, request path, timestamp) as part of its infrastructure — refer to <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare's privacy policy</a> for details on how that data is handled.</p>
+      <p>We do not have access to individual visitor logs.</p>
+
+      <h2>Browser extensions</h2>
+      <p>All LocalWard browser extensions follow the same data principles:</p>
+      <ul>
+        <li>No data is sent to LocalWard servers (we don't run any)</li>
+        <li>No analytics or usage telemetry</li>
+        <li>No crash reporters or error logging to external services</li>
+        <li>No third-party SDKs with network access</li>
+        <li>All storage is local — browser <code>localStorage</code>, <code>IndexedDB</code>, or exported files on your machine</li>
+      </ul>
+      <p>Each extension's README documents exactly which browser permissions it requests and why.</p>
+
+      <h2>SaveChats</h2>
+      <p>SaveChats reads conversation content from AI chat pages (ChatGPT, Claude, Gemini) only when you explicitly trigger a save. That content is written to a local Markdown file on your machine. Nothing is sent anywhere else.</p>
+
+      <h2>BrowseLog</h2>
+      <p>BrowseLog records URLs you visit in browser local storage. That data never leaves your device. Exports are generated locally and saved to wherever you choose on your machine.</p>
+
+      <h2>LocalWard Webhooks for Obsidian</h2>
+      <p>This Obsidian plugin runs a local HTTP server that listens only on <code>localhost</code>. It accepts data from other LocalWard extensions running in the same browser on the same machine. No data is transmitted over the internet.</p>
+
+      <h2>Open source as a privacy guarantee</h2>
+      <p>Every claim in this policy is verifiable by reading the source code. All repositories are public on <a href="https://github.com/LocalWard" target="_blank" rel="noopener">GitHub</a> under the MIT license. If you ever find that our code does something inconsistent with this policy, please open an issue immediately.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>If we ever change this policy in a way that is less protective of your privacy, we will announce it prominently in the relevant GitHub repository before the change takes effect. The policy update date at the top of this page will reflect any revisions.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about privacy, security disclosures, or anything else: <a href="mailto:support@localward.com">support@localward.com</a></p>
+
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-left">© 2025 LocalWard. MIT Licensed. &nbsp;·&nbsp; <a href="mailto:support@localward.com" style="color:var(--muted)">support@localward.com</a></div>
+    <ul class="footer-links">
+      <li><a href="/about">About</a></li>
+      <li><a href="/privacy">Privacy</a></li>
+      <li><a href="https://github.com/LocalWard" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>

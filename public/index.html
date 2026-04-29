@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LocalWard — Browser tools you can actually trust</title>
+  <meta name="description" content="LocalWard builds open-source browser extensions that are single-purpose, privacy-first, and transparent. No hidden tracking, no data collection, no surprises." />
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡</text></svg>" />
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="/">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+      </svg>
+      LocalWard
+    </a>
+    <ul class="nav-links">
+      <li><a href="/" class="active">Home</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/privacy">Privacy</a></li>
+      <li><a href="https://github.com/LocalWard" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <div class="hero">
+    <div class="hero-badge">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+      </svg>
+      Open Source · Privacy First
+    </div>
+    <h1>Browser tools you can<br>actually trust</h1>
+    <p>LocalWard builds focused browser extensions with one rule: your data stays yours. No servers, no tracking, no ownership surprises.</p>
+    <div class="hero-actions">
+      <a href="#products" class="btn btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>
+        </svg>
+        View Extensions
+      </a>
+      <a href="/about" class="btn btn-ghost">Our Mission</a>
+    </div>
+  </div>
+
+  <hr class="divider" />
+
+  <section>
+    <p class="section-label">Why LocalWard</p>
+    <h2 class="section-title">Built on a simple promise</h2>
+    <p class="section-sub">Every extension we ship follows the same principles. Know what you're installing before you install it.</p>
+    <ul class="principles-list">
+      <li><strong>Single-purpose</strong> — Each tool does one thing well. No feature creep, no bloat.</li>
+      <li><strong>Local by default</strong> — Your data never leaves your machine. No cloud sync, no analytics pings.</li>
+      <li><strong>Fully transparent</strong> — All code is open source, auditable, and MIT licensed.</li>
+      <li><strong>Stable ownership</strong> — No acquisitions, no pivots. Built for the long term.</li>
+    </ul>
+  </section>
+
+  <hr class="divider" />
+
+  <section id="products">
+    <p class="section-label">Extensions &amp; Tools</p>
+    <h2 class="section-title">Everything we've built</h2>
+    <p class="section-sub">Open source, MIT licensed, and maintained for the long haul.</p>
+
+    <div class="products">
+
+      <div class="product-card">
+        <div>
+          <div class="product-meta">
+            <span class="product-name">SaveChats</span>
+            <span class="product-tag">Chrome Extension</span>
+          </div>
+          <p class="product-desc">Save your ChatGPT, Claude, and Gemini conversations as local Markdown files with one click. Conversations are stored on your machine — no server ever sees them.</p>
+          <div class="product-features">
+            <span class="feature-pill">ChatGPT</span>
+            <span class="feature-pill">Claude</span>
+            <span class="feature-pill">Gemini</span>
+            <span class="feature-pill">Markdown export</span>
+            <span class="feature-pill">No servers</span>
+          </div>
+        </div>
+        <div class="product-actions">
+          <a href="https://github.com/LocalWard/SaveChats" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div>
+          <div class="product-meta">
+            <span class="product-name">BrowseLog</span>
+            <span class="product-tag">Chrome Extension</span>
+          </div>
+          <p class="product-desc">Open-source browser history you actually own. Every URL stays local, exports in seconds, and feeds straight into your LLM or personal knowledge base.</p>
+          <div class="product-features">
+            <span class="feature-pill">Local storage</span>
+            <span class="feature-pill">CSV / JSON export</span>
+            <span class="feature-pill">LLM-ready</span>
+            <span class="feature-pill">No tracking</span>
+          </div>
+        </div>
+        <div class="product-actions">
+          <a href="https://github.com/LocalWard/BrowseLog" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div>
+          <div class="product-meta">
+            <span class="product-name">LocalWard Webhooks for Obsidian</span>
+            <span class="product-tag">Obsidian Plugin</span>
+          </div>
+          <p class="product-desc">Runs a local HTTP server inside Obsidian to receive data from LocalWard browser extensions. Pipe SaveChats and BrowseLog data directly into your vault.</p>
+          <div class="product-features">
+            <span class="feature-pill">Obsidian</span>
+            <span class="feature-pill">Local HTTP server</span>
+            <span class="feature-pill">Vault integration</span>
+          </div>
+        </div>
+        <div class="product-actions">
+          <a href="https://github.com/LocalWard/obsidian-localward-webhooks" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="divider" />
+
+  <section style="text-align:center; padding: 80px 0;">
+    <h2 class="section-title">Open source, always</h2>
+    <p style="color: var(--muted); max-width: 480px; margin: 0 auto 32px; line-height: 1.7;">Every line of code is on GitHub. Review it, fork it, contribute to it. That's the only way to rebuild trust in browser software.</p>
+    <a href="https://github.com/LocalWard" target="_blank" rel="noopener" class="btn btn-primary">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+      </svg>
+      View on GitHub
+    </a>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-left">© 2025 LocalWard. MIT Licensed. &nbsp;·&nbsp; <a href="mailto:support@localward.com" style="color:var(--muted)">support@localward.com</a></div>
+    <ul class="footer-links">
+      <li><a href="/about">About</a></li>
+      <li><a href="/privacy">Privacy</a></li>
+      <li><a href="https://github.com/LocalWard" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+  // Highlight active nav link
+  const links = document.querySelectorAll('.nav-links a');
+  links.forEach(l => {
+    if (l.href === location.href) l.classList.add('active');
+    else l.classList.remove('active');
+  });
+</script>
+
+</body>
+</html>

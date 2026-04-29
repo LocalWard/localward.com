@@ -1,0 +1,10 @@
+# Cloudflare Workers
+.wrangler/
+
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+.dev.vars
